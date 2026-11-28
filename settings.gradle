@@ -1,0 +1,3 @@
+rootProject.name = 'Uptodown App Store'
+
+include 'app'
