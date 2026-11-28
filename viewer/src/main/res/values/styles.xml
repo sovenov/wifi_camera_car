@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wi-Fi Камера</string>
+    <style name="Theme.VideoWifi" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111111</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#70E2B6</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="Theme.VideoWifi.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">#1A1A1A</item>
+        <item name="android:colorAccent">#70E2B6</item>
+    </style>
+    <style name="Theme.VideoWifi.Dialog.Light" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">#007653</item>
+    </style>
+</resources>
